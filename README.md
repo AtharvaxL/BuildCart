@@ -91,8 +91,8 @@ The project demonstrates real-world e-commerce features including authentication
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/hridayesh-arya/BuildCart.git
-cd buildcart
+git clone https://github.com/AtharvaxL/BuildCart.git
+cd BuildCart
 ```
 
 ---
@@ -175,10 +175,3 @@ buildcart/
 │   └── index.html
 ```
 
----
-
-## 👨‍💻 Author
-
-Made with ❤️ by **Hridayesh**
-
----
